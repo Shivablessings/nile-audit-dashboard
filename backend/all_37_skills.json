@@ -1,0 +1,298 @@
+[
+  {
+    "check_no": 1,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "MEAL PLAN EARLY CHECK-IN",
+    "department": "Front Office | Ancillary Revenue Integrity",
+    "primary_report_ref": "Meal Plan Report (arrivals.pdf / meal_plan.xlsx) & Cashier Audit.pdf",
+    "pms_pos_codes": "Oracle Opera PMS v5 Front Desk | Trx Codes: 1005 (Early Check-In / Day Use), 1000 (Room Tariff)"
+  },
+  {
+    "check_no": 2,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "MEAL PLAN RATE & INCLUSIONS AUDIT",
+    "department": "Front Office & Reservations | Rate Integrity",
+    "primary_report_ref": "Meal Plan Report & Rate Variance.pdf & Reservation Contracts / Vouchers",
+    "pms_pos_codes": "Opera Reservations | Rate Codes: RACK, CORP, OTA, PKG | Trx Codes: 1000 (Room Net), 2000 (F&B Inclusions), 8000/8001 (Room GST)"
+  },
+  {
+    "check_no": 3,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "COMPLIMENTARY & HOUSE USE SUITES",
+    "department": "Front Office | Executive Governance",
+    "primary_report_ref": "Meal Plan Report & Guests INH Complimentary.pdf & Room Plan.pdf",
+    "pms_pos_codes": "Opera PMS Rate Codes: Z-COMP (Complimentary), Z-HOUSE (House Use) | Trx 1000 (\u20b90.00)"
+  },
+  {
+    "check_no": 4,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "DEPARTURES & LATE CHECK-OUT AUDIT",
+    "department": "Front Office | Ancillary Revenue Integrity",
+    "primary_report_ref": "Departures Report (departures.pdf) & Cashier Audit.pdf & Front Desk Alerts",
+    "pms_pos_codes": "Opera Front Desk / Cashiering | Trx Codes: 1004 (Late Check-Out Surcharge), 1000 (Room Tariff)"
+  },
+  {
+    "check_no": 5,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "CASHIER CASH SURVEILLANCE & PAN COMPLIANCE",
+    "department": "Front Office & POS Cashiering | Statutory AML",
+    "primary_report_ref": "Opera Cashier Audit.pdf & Journal by Cashier and Transaction Code.xlsx",
+    "pms_pos_codes": "Opera Cashiering | Trx Codes: 9001 (Front Desk Cash), 9100 (POS Cash), 7000 (Cash Drop)"
+  },
+  {
+    "check_no": 6,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "NEGATIVE POSTINGS & REVENUE ALLOWANCES",
+    "department": "Front Office & Accounts | Revenue Leakage Prevention",
+    "primary_report_ref": "Financial Transactions with Generates.pdf & Allowance Register",
+    "pms_pos_codes": "Opera Cashiering | Trx Codes: 1500 (Room Allowance), 2500 (F&B Allowance), 8005 (Tax Rebate)"
+  },
+  {
+    "check_no": 7,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "FISCAL TAX INVOICE SEQUENTIAL GAP AUDIT",
+    "department": "Front Office & Finance | Statutory Tax Compliance",
+    "primary_report_ref": "Financial Transactions with Generates.pdf & Folio Invoicing Register",
+    "pms_pos_codes": "Opera Fiscal Invoicing | Invoice Numbers (#9887 to #9923)"
+  },
+  {
+    "check_no": 8,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "TRANSACTION CODES & GST SLAB AUDIT",
+    "department": "Finance & Taxation | Statutory GST",
+    "primary_report_ref": "Financial Transactions with Generates.pdf & Source code wise Revenue.pdf",
+    "pms_pos_codes": "Opera PMS findeptcodes | Trx 1000 (Tariff), 8000/8001 (CGST/SGST 2.5%), 8002/8003 (CGST/SGST 9%), 8006/8007 (F&B GST 2.5%), 8010/8011 (Laundry GST 9%)"
+  },
+  {
+    "check_no": 9,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "TOUCHE POS DEPARTMENTAL SALES & COVERS",
+    "department": "Food & Beverage Controls | Revenue & Metrics Integrity",
+    "primary_report_ref": "Touche Department Sales Summary / Sales by Outlet & Daily F&B Flash",
+    "pms_pos_codes": "Touche POS (Prolifics/ShawMan) | Outlets: Citrus Cafe, In-Room Dining (IRD), Lounge, Banquets"
+  },
+  {
+    "check_no": 10,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "TOUCHE POS TO OPERA CASHIER 1 RECONCILIATION",
+    "department": "Food & Beverage & Night Audit | System Interface Integrity",
+    "primary_report_ref": "Touche POS Settlement Summary & Opera Cashier Audit.pdf (Cashier 1)",
+    "pms_pos_codes": "Opera Cashier 1 Interface | Trx Codes: 9101 (Room Transfer), 9106 (POS Diners/Cards), 9100 (POS Cash), 9103 (POS UPI)"
+  },
+  {
+    "check_no": 11,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "TOUCHE OPEN CHECKS & UNSETTLED TABLES",
+    "department": "Food & Beverage Controls | Cashier Settlement Discipline",
+    "primary_report_ref": "Touche Open Checks Report / Open Tables Register & Shift-End Summary",
+    "pms_pos_codes": "Touche POS Outlets | Status: 'OPEN', 'UNSETTLED', 'PRINTED'"
+  },
+  {
+    "check_no": 12,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "TOUCHE NON-CHARGEABLE (NC) & ENTERTAINMENT",
+    "department": "Food & Beverage Controls | Cost Leakage Prevention",
+    "primary_report_ref": "Touche NC Dining Report / NC Bill Register & Signed NC Vouchers",
+    "pms_pos_codes": "Touche POS Settlement Tenders: NC, ENTERTAINMENT, OFFICER CHECK, FOOD TRIAL"
+  },
+  {
+    "check_no": 13,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "KOT VOIDS, ITEM CANCELLATIONS & RECALLED CHECKS",
+    "department": "Food & Beverage Controls | Kitchen & Cashier Integrity",
+    "primary_report_ref": "mis void iteam.pdf (Void Item Report) & recalled checks.pdf",
+    "pms_pos_codes": "Touche POS Back-Office | Action Codes: VOID_KOT, VOID_ITEM, RECALL_CHECK"
+  },
+  {
+    "check_no": 14,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "USER ACTIVITY LOG & SYSTEM TECHNICAL ANOMALIES",
+    "department": "Systems & IT / Security | Audit Trail Integrity",
+    "primary_report_ref": "User Activity Log.pdf & Opera System Log",
+    "pms_pos_codes": "Oracle Opera PMS System Audit & Security Trail | Action Codes: Logins, Overrides, Folio Voiding"
+  },
+  {
+    "check_no": 15,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "FRONT DESK ALERTS & UNBILLED EXTRA BEDS",
+    "department": "Front Office & Housekeeping | Ancillary Revenue",
+    "primary_report_ref": "Front Desk Alert Register & Meal Plan Report & Housekeeping Extra Bed Log",
+    "pms_pos_codes": "Opera Front Desk | Trx Codes: 1002 (Extra Bed / Rollaway Tariff), Front Desk Alert Notes"
+  },
+  {
+    "check_no": 16,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "HIGH BALANCE GUEST FOLIO SURVEILLANCE",
+    "department": "Front Office & Credit | Financial Risk Management",
+    "primary_report_ref": "High Balance Guest Folio Report & Detailed Folio.pdf & In-House Guest Ledger",
+    "pms_pos_codes": "Opera Front Desk / Credit Management | Folio Balance Threshold: > \u20b91,50,000.00"
+  },
+  {
+    "check_no": 17,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "GUEST PAID-OUTS & CASH DISBURSEMENTS",
+    "department": "Front Office Cashiering | Cash Custody",
+    "primary_report_ref": "Opera Cashier Audit.pdf & Paid Out Vouchers & Guest Folios",
+    "pms_pos_codes": "Opera Cashiering | Trx Codes: 1003 (Paid Out), 7000 (Cash Disbursement)"
+  },
+  {
+    "check_no": 18,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "ELECTRONIC KEY CARD LOG VS ROOM PLAN OCCUPANCY",
+    "department": "Front Office & Security | Asset & Occupancy Integrity",
+    "primary_report_ref": "Room key log Opera.pdf & Room Plan.pdf & Housekeeping Discrepancy Report",
+    "pms_pos_codes": "Electronic Door Lock Interface (VingCard/Salto) vs Opera PMS Room Plan"
+  },
+  {
+    "check_no": 19,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "DRY STATE STATUTORY COMPLIANCE (ZERO LIQUOR / ZERO TOBACCO)",
+    "department": "Food & Beverage & Governance | Statutory Prohibition Compliance",
+    "primary_report_ref": "Touche POS Item Master & Touche Sales Summary & Source code wise Revenue.pdf",
+    "pms_pos_codes": "Touche POS / Opera PMS | Trx Codes: Zero Liquor Codes, Zero Tobacco Codes"
+  },
+  {
+    "check_no": 20,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "TRIAL BALANCE BALANCING & ZERO-DIFFERENCE GATE",
+    "department": "Finance & Accounts | General Ledger Integrity",
+    "primary_report_ref": "Trial Balance Oct-26 - RDK.xlsx & Alif ERP General Ledger",
+    "pms_pos_codes": "Back-Office ERP (Alif Software) | Master General Ledger Chart of Accounts"
+  },
+  {
+    "check_no": 21,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "GUEST LEDGER (IN-HOUSE FOLIOS) RECONCILIATION",
+    "department": "Front Office & Finance | Subledger Reconciliation",
+    "primary_report_ref": "Opera Detailed Folio / Trial Balance of Guest Ledger & GL Account 1101",
+    "pms_pos_codes": "Opera Guest Ledger vs Alif GL Account: 1101 (Guest Ledger Control)"
+  },
+  {
+    "check_no": 22,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "CITY LEDGER / ACCOUNTS RECEIVABLE (AR) AGING AUDIT",
+    "department": "Accounts Receivable & Credit | Asset Recovery",
+    "primary_report_ref": "Aging Summary of All Accounts.pdf & Alif GL Account 1102 & Corporate Master",
+    "pms_pos_codes": "Opera City Ledger vs Alif GL Account: 1102 (Accounts Receivable Control)"
+  },
+  {
+    "check_no": 23,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "ADVANCE DEPOSIT LEDGER RECONCILIATION",
+    "department": "Reservations & Accounts | Liability Integrity",
+    "primary_report_ref": "Deposit Ledger Report.pdf & Alif GL Account 2105 (Guest Deposits)",
+    "pms_pos_codes": "Opera Reservation Deposits vs Alif GL Account: 2105 (Advance Deposits Control)"
+  },
+  {
+    "check_no": 24,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "CASHIER FLOATS & HOUSE BANKS AUDIT",
+    "department": "Finance & Cashiering | Physical Cash Control",
+    "primary_report_ref": "Cashier Summary / Float Acknowledgment Slips & Alif GL Account 1001",
+    "pms_pos_codes": "Front Desk & POS Cashier House Banks vs Alif GL Account: 1001 (Cash in Hand / Floats)"
+  },
+  {
+    "check_no": 25,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "BANK RECONCILIATION & CREDIT CARD EDC SETTLEMENTS",
+    "department": "Finance & Treasury | Banking Controls",
+    "primary_report_ref": "Bank Statements & Credit Card EDC Batch Slips & Alif Bank Accounts",
+    "pms_pos_codes": "Alif GL Bank Accounts: 1010 (Current Account), 1015 (Credit Card Clearing)"
+  },
+  {
+    "check_no": 26,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "ACCOUNTS PAYABLE (AP) & MSME 45-DAY COMPLIANCE",
+    "department": "Accounts Payable & Finance | Statutory Compliance",
+    "primary_report_ref": "Creditors Outstanding / AP Aging Report & Alif GL Account 2101 & MSME Master",
+    "pms_pos_codes": "Alif Accounts Payable vs GL Account: 2101 (Trade Creditors Control)"
+  },
+  {
+    "check_no": 27,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "STORES INVENTORY CLOSING STOCK VALUATION",
+    "department": "Stores & Materials / Cost Control | Inventory Asset Integrity",
+    "primary_report_ref": "Stores Closing Stock Valuation Sheet & Physical Stock Sheets & GL 1200",
+    "pms_pos_codes": "Alif Inventory GL Accounts: 1201 (Food Stores), 1202 (Beverage Stores), 1205 (General Stores)"
+  },
+  {
+    "check_no": 28,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "FIXED ASSET REGISTER (FAR) & DEPRECIATION AUDIT",
+    "department": "Finance & Engineering | Capital Asset Stewardship",
+    "primary_report_ref": "Fixed Asset Register (FAR) & Capital Purchase Invoices & GL 1500 / 1600",
+    "pms_pos_codes": "Alif GL Accounts: 1500 (Gross Block), 1600 (Accumulated Depreciation), 1550 (CWIP)"
+  },
+  {
+    "check_no": 29,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "PREPAID EXPENSES AMORTIZATION SCHEDULE",
+    "department": "Finance & Accounts | Accrual Accounting",
+    "primary_report_ref": "Prepaid Expenses Schedule & Policy Invoices & Alif GL Account 1301",
+    "pms_pos_codes": "Alif GL Account: 1301 (Prepaid Expenses Control)"
+  },
+  {
+    "check_no": 30,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "MONTHLY PROVISIONS & ACCRUED LIABILITIES",
+    "department": "Finance & Accounts | Expense Completeness",
+    "primary_report_ref": "Provisions & Accruals Schedule & Utility Bills & Alif GL Account 2200",
+    "pms_pos_codes": "Alif GL Account: 2200 (Accrued Expenses & Outstanding Liabilities)"
+  },
+  {
+    "check_no": 31,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "PAYROLL, BIOMETRIC ATTENDANCE & STATUTORY REMITTANCE",
+    "department": "Human Resources & Finance | Payroll & Labor Compliance",
+    "primary_report_ref": "Monthly Payroll Register & Biometric Attendance Logs & ECR Challans",
+    "pms_pos_codes": "Alif GL Accounts: 5101 (Salaries & Wages), 2310 (PF Payable), 2315 (ESIC Payable), 2320 (PT Payable)"
+  },
+  {
+    "check_no": 32,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "STATUTORY GST (GSTR-1 & GSTR-3B) VS FINANCIAL BOOKS",
+    "department": "Finance & Taxation | Statutory Indirect Tax",
+    "primary_report_ref": "GSTR-1 Portal Summary & GSTR-3B Filed Returns & Alif GST Accounts",
+    "pms_pos_codes": "Alif GL Accounts: 2401 (Output CGST), 2402 (Output SGST), 1401 (Input Tax Credit ITC)"
+  },
+  {
+    "check_no": 33,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "STATUTORY TDS COMPLIANCE & CHALLAN RECONCILIATION",
+    "department": "Finance & Taxation | Statutory Direct Tax",
+    "primary_report_ref": "Monthly TDS Computation Sheet & IT Portal Challans (BSR) & GL 2300",
+    "pms_pos_codes": "Alif GL Accounts: 2301 (TDS 194C Contractors), 2302 (TDS 194J Professionals), 2303 (TDS 194I Rent)"
+  },
+  {
+    "check_no": 34,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "BANQUET FUNCTION PROSPECTS & ADVANCE REALIZATION",
+    "department": "Banquets & Sales | Revenue Integrity",
+    "primary_report_ref": "Banquet Function Prospectus (BFP) & Event Invoices & Advance Ledger",
+    "pms_pos_codes": "Opera Sales & Catering / Touche Banquet POS | Trx Codes: 3000 (Banquet Food), 3100 (Hall Rent)"
+  },
+  {
+    "check_no": 35,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "PURCHASE ORDERS & 3-WAY MATCHING AUDIT",
+    "department": "Purchasing & Materials | Procurement Integrity",
+    "primary_report_ref": "Purchase Orders (PO) & Goods Receipt Notes (GRN) & Vendor Tax Invoices",
+    "pms_pos_codes": "Alif Materials Management & Accounts Payable Modules"
+  },
+  {
+    "check_no": 36,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "STORES INDENTS, ISSUES & SLOW-MOVING STOCK",
+    "department": "Stores & Cost Control | Asset Preservation",
+    "primary_report_ref": "Store Issue Requisitions & Inter-Departmental Issue Slips & Stock Ledger",
+    "pms_pos_codes": "Alif Materials Management Module | Store Issue Vouchers (SIV)"
+  },
+  {
+    "check_no": 37,
+    "category": "PART 1: DAILY INCOME & PMS/POS AUDIT",
+    "module_name": "OTA COMMISSION & VOUCHER RECONCILIATION",
+    "department": "Revenue Management & Accounts | Distribution Cost Integrity",
+    "primary_report_ref": "Aging Summary of All Accounts.pdf & OTA Extranet Statements (MMT, Agoda, Booking)",
+    "pms_pos_codes": "Opera Accounts Receivable / Travel Agent Commission | Trx Codes: 9003 (City Ledger)"
+  }
+]

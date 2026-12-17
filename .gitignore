@@ -1,0 +1,68 @@
+# Live database (NEVER commit)
+nile_audit.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Node dependencies
+node_modules/
+
+# Built frontend assets
+frontend/assets/
+
+# Agent artifacts
+.bandhu-audit/
+
+# Logs
+*.log
+server.err
+server.out
+server_start.log
+
+# QA proofs & screenshots (dev artifacts, not source)
+qa_proofs/
+qa_screenshots/
+
+# Storage data (audited workbooks, backups, raw reports)
+storage/
+
+# Scratch
+scratch/
+
+# Audit reports (dev artifacts)
+APP_TEST_AUDIT_REPORT.md
+AGENTSHIELD_AUDIT_REPORT.md
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Vanilla backup (legacy, not active source)
+frontend_vanilla_backup/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment (if any)
+.env
+.env.local
